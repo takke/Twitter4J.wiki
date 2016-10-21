@@ -8,7 +8,7 @@
 
 ## master_based_dev
 
-@yusuke/twitter4j/master をベースに、TwitPane に必要な PR というかブランチをマージしたもの。
+@yusuke/twitter4j/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
 
 ```bash
 $ git remote add Bunkerbewohner git@github.com:Bunkerbewohner/twitter4j.git
