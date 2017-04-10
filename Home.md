@@ -10,6 +10,8 @@
 
 ## master_based_dev
 
+https://github.com/takke/twitter4j/commits/master_based_dev
+
 @yusuke/twitter4j/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
 
 ```bash
