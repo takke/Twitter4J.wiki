@@ -1,5 +1,7 @@
 # takke's memo
 
+- [Twitter4J開発手順メモ(私家版の作り方) - Qiita](http://qiita.com/takke/items/888af6628e01de722a16)
+
 # branches
 
 ## master
