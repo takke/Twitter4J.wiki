@@ -28,7 +28,7 @@ $ git checkout master_based_dev
 $ git reset --hard f2ff1ea
 $ git merge origin/support_attachment_url       #248
 $ git merge Bunkerbewohner/TFJ-886              #232 add "tweet_volume" to Trend
-$ git merge origin/support_create_message       #xxx
+$ git merge origin/support_create_message       #260
 ```
 
 ## dev
