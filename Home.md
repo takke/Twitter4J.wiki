@@ -23,15 +23,15 @@ $ git fetch moko256
 
 $ git checkout master_based_dev
 #$ git reset --hard 4ebca9
-#$ git merge origin/support_attachment_url       #248
+#$ git merge origin/support_attachment_url       #248 Support attachment_url
 #$ git merge origin/support_extended_tweets      #250 12/24 yusuke/master マージ済み
 #$ git merge Bunkerbewohner/TFJ-886              #232 add "tweet_volume" to Trend
 #$ git merge origin/remove_extended_media_entity #247 12/24 yusuke/master マージ済み
 
 $ git reset --hard f2ff1ea
-$ git merge origin/support_attachment_url       #248
+$ git merge origin/support_attachment_url       #248 Support attachment_url
 $ git merge Bunkerbewohner/TFJ-886              #232 add "tweet_volume" to Trend
-$ git merge origin/support_create_message       #260
+$ git merge origin/support_create_message       #260 Support create message with attach media
 $ git merge moko256/add_size_of_profile_banner  #265 profile_bannerのURLを取得できるサイズの追加
 ```
 
