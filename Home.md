@@ -18,6 +18,9 @@ https://github.com/takke/twitter4j/commits/master_based_dev
 $ git remote add Bunkerbewohner git@github.com:Bunkerbewohner/twitter4j.git
 $ git fetch Bunkerbewohner
 
+$ git remote add moko256 git@github.com:moko256/twitter4j.git
+$ git fetch moko256
+
 $ git checkout master_based_dev
 #$ git reset --hard 4ebca9
 #$ git merge origin/support_attachment_url       #248
@@ -29,6 +32,7 @@ $ git reset --hard f2ff1ea
 $ git merge origin/support_attachment_url       #248
 $ git merge Bunkerbewohner/TFJ-886              #232 add "tweet_volume" to Trend
 $ git merge origin/support_create_message       #260
+$ git merge moko256/add_size_of_profile_banner  #265 profile_bannerのURLを取得できるサイズの追加
 ```
 
 ## dev
