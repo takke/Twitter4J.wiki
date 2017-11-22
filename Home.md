@@ -26,6 +26,9 @@ $ git fetch Bunkerbewohner
 $ git remote add moko256 git@github.com:moko256/twitter4j.git
 $ git fetch moko256
 
+$ git remote add krallus git@github.com:krallus/twitter4j.git
+$ git fetch krallus
+
 $ git checkout master_based_dev
 #$ git reset --hard 4ebca9
 #$ git merge origin/support_attachment_url       #248 Support attachment_url
@@ -39,6 +42,8 @@ $ git merge Bunkerbewohner/TFJ-886                   #232 add "tweet_volume" to 
 $ git merge origin/support_create_message            #260 Support create message with attach media
 $ git merge moko256/add_size_of_profile_banner       #265 profile_bannerのURLを取得できるサイズの追加
 $ git merge origin/add_size_of_profile_image_400x400 #271 add 400x400 size of profile image
+$ git merge krallus/use-codepoints-for-entity-index-sliding #263 Use codepoints for entity index sliding
+
 ```
 
 ## dev
