@@ -13,6 +13,9 @@ $ mvn clean install -Dmaven.test.skip=true
 
 @yusuke/twitter4j/master と同じもの。
 
+## dev
+旧 TwitPane 用。OkHttp2 版。
+
 ## master_based_dev
 
 https://github.com/takke/twitter4j/commits/master_based_dev
@@ -43,6 +46,3 @@ $ git merge origin/add_size_of_profile_image_400x400 #271 add 400x400 size of pr
 #$ git merge krallus/use-codepoints-for-entity-index-sliding #263 Use codepoints for entity index sliding
 
 ```
-
-## dev
-旧 TwitPane 用。OkHttp2 版。
