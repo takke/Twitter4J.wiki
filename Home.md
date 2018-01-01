@@ -44,5 +44,6 @@ $ git merge origin/support_create_message            #260 Support create message
 $ git merge moko256/add_size_of_profile_banner       #265 profile_bannerのURLを取得できるサイズの追加
 $ git merge origin/add_size_of_profile_image_400x400 #271 add 400x400 size of profile image
 #$ git merge krallus/use-codepoints-for-entity-index-sliding #263 Use codepoints for entity index sliding
-
+$ git merge care_empty_string_of_profile_image       #275 care empty string of profile image url
+$ git merge moko256/add_getter_of_okhttpclient       #274 AlternativeHttpClientImplのインスタンスからOkHttpClientを取得できるようにgetterの追加
 ```
