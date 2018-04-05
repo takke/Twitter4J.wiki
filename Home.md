@@ -40,7 +40,7 @@ $ git checkout master_based_dev
 $ git reset --hard f2ff1ea
 $ git merge origin/support_attachment_url            #248 Support attachment_url
 $ git merge Bunkerbewohner/TFJ-886                   #232 add "tweet_volume" to Trend
-$ git merge origin/support_create_message            #260 Support create message with attach media
+$ git merge origin/support_create_message            #260 Support direct messages events api (create message with attach media)
 $ git merge moko256/add_size_of_profile_banner       #265 profile_bannerのURLを取得できるサイズの追加
 $ git merge origin/add_size_of_profile_image_400x400 #271 add 400x400 size of profile image
 #$ git merge krallus/use-codepoints-for-entity-index-sliding #263 Use codepoints for entity index sliding
