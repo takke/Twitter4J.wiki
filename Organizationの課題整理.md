@@ -12,6 +12,9 @@
    * maven central にリリースするためには認証とか大変でしたっけ？(organizationに移行してもできる？)
    * この機会に別のところに移す？
 
+ * Web (twitter4j.org) の更新どうする？
+   * サポートAPI(http://twitter4j.org/ja/api-support.html)とかも新API対応にあわせて更新が必要
+
  * テスト
    * テスト用のTwitterアカウントの準備がかなりかなりかなり大変
    * テストだけ yusuke さんにやってもらう？
@@ -28,7 +31,7 @@
      * jarが生成出来ればいいのであれば Gradle でも問題ない？
 
  * コーディング規約、Javaバージョンなど
-   * 現行を踏襲する。安易に Java バージョンを上げない。
+   * 現行を踏襲する。安易に Java バージョンを上げない。 http://twitter4j.org/ja/development.html
 
 # 参考
 
