@@ -13,7 +13,7 @@
    * この機会に別のところに移す？
 
  * Web (twitter4j.org) の更新どうする？
-   * サポートAPI(http://twitter4j.org/ja/api-support.html)とかも新API対応にあわせて更新が必要
+   * サポートAPI(http://twitter4j.org/ja/api-support.html) とかも新API対応にあわせて更新が必要
 
  * テスト
    * テスト用のTwitterアカウントの準備がかなりかなりかなり大変
