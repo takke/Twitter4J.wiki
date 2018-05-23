@@ -6,6 +6,10 @@
  * PRがいつまで経ってもマージされない
  * PRがマージされないので「あるPRに依存した機能」を開発しにくい(例：https://github.com/takke/twitter4j/pull/2)
 
+ => というわけで Twitter4J の開発を Organization に移管するとどうなるのかを考えてみた。
+
+ぶっちゃけマージ作業だけでも手伝えればいいのかなと思うのですが。
+
 # TODO/Issue
 
  * リリース
