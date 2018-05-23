@@ -34,8 +34,8 @@ $ git fetch moko256
 
 $ git checkout master_based_dev
 #$ git reset --hard 4ebca9
-#$ git merge origin/support_extended_tweets      #250 12/24 yusuke/master マージ済み
-#$ git merge origin/remove_extended_media_entity #247 12/24 yusuke/master マージ済み
+#$ git merge origin/support_extended_tweets      #250 2016/12/24 yusuke/master マージ済み
+#$ git merge origin/remove_extended_media_entity #247 2016/12/24 yusuke/master マージ済み
 
 $ git reset --hard f2ff1ea
 $ git merge origin/support_attachment_url            #248 Support attachment_url
