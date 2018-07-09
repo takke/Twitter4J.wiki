@@ -9,16 +9,15 @@ $ mvn clean install -Dmaven.test.skip=true
 
 # branches
 
-## master
+## yusuke_master
 
 @yusuke/twitter4j/master と同じもの。
 
-## dev
-旧 TwitPane 用。OkHttp2 版。
+## master
 
-## master_based_dev
+https://github.com/takke/twitter4j/commits/master
 
-https://github.com/takke/twitter4j/commits/master_based_dev
+元々は master_based_dev という名前だったもの。
 
 @yusuke/twitter4j/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
 
