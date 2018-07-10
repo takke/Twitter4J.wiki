@@ -40,4 +40,5 @@ $ git merge care_empty_string_of_profile_image       #275 care empty string of p
 $ git merge moko256/add_getter_of_okhttpclient       #274 AlternativeHttpClientImplのインスタンスからOkHttpClientを取得できるようにgetterの追加
 $ git merge origin/support_quoted_status_permalink   #280 Support quoted_status_permalink
 $ git merge origin/switch_to_gradle                  #未PR gradle対応
+$ git merge origin/readme                            #未PR README.mdなど
 ```
