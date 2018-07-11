@@ -28,6 +28,9 @@ $ git fetch Bunkerbewohner
 $ git remote add moko256 git@github.com:moko256/twitter4j.git
 $ git fetch moko256
 
+$ git remote add aniketdivekar git@github.com:aniketdivekar/twitter4j.git
+$ git fetch aniketdivekar
+
 $ git checkout master
 
 $ git reset --hard f2ff1ea
@@ -41,4 +44,7 @@ $ git merge moko256/add_getter_of_okhttpclient       #274 AlternativeHttpClientI
 $ git merge origin/support_quoted_status_permalink   #280 Support quoted_status_permalink
 $ git merge origin/switch_to_gradle                  #未PR gradle対応
 $ git merge origin/readme                            #未PR README.mdなど
+
+$ git merge aniketdivekar/master                     #243 adding un-retweet api
+
 ```
