@@ -34,6 +34,9 @@ $ git fetch aniketdivekar master
 $ git remote add akshanshjain95 git@github.com:akshanshjain95/twitter4j.git
 $ git fetch akshanshjain95 patch-2
 
+$ git remote add IEnoobong git@github.com:IEnoobong/twitter4j.git
+$ git fetch IEnoobong master
+
 $ git checkout master
 
 $ git reset --hard f2ff1ea
@@ -51,4 +54,5 @@ $ git merge origin/readme                            #未PR README.mdなど
 $ git merge aniketdivekar/master                     #243 adding un-retweet api
 $ git merge akshanshjain95/patch-2                   #268 Fix javadoc of EntitySupport
 
+$ git merge --no-commit IEnoobong/master             #266 Make StreamListener public (for Kotlin)
 ```
