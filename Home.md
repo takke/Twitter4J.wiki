@@ -23,13 +23,16 @@ https://github.com/takke/twitter4j/commits/master
 
 ```bash
 $ git remote add Bunkerbewohner git@github.com:Bunkerbewohner/twitter4j.git
-$ git fetch Bunkerbewohner
+$ git fetch Bunkerbewohner TFJ-886
 
 $ git remote add moko256 git@github.com:moko256/twitter4j.git
 $ git fetch moko256
 
 $ git remote add aniketdivekar git@github.com:aniketdivekar/twitter4j.git
-$ git fetch aniketdivekar
+$ git fetch aniketdivekar master
+
+$ git remote add akshanshjain95 git@github.com:akshanshjain95/twitter4j.git
+$ git fetch akshanshjain95 patch-2
 
 $ git checkout master
 
@@ -46,5 +49,6 @@ $ git merge origin/switch_to_gradle                  #未PR gradle対応
 $ git merge origin/readme                            #未PR README.mdなど
 
 $ git merge aniketdivekar/master                     #243 adding un-retweet api
+$ git merge akshanshjain95/patch-2                   #268 Fix javadoc of EntitySupport
 
 ```
