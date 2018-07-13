@@ -37,6 +37,10 @@ $ git fetch akshanshjain95 patch-2
 $ git remote add IEnoobong git@github.com:IEnoobong/twitter4j.git
 $ git fetch IEnoobong master
 
+$ git remote add abhishek1203 git@github.com:abhishek1203/twitter4j.git
+$ git fetch abhishek1203 master
+
+
 $ git checkout master
 
 $ git reset --hard f2ff1ea
@@ -56,5 +60,7 @@ $ git merge aniketdivekar/master                     #243 adding un-retweet api
 $ git merge akshanshjain95/patch-2                   #268 Fix javadoc of EntitySupport
 $ git merge --no-commit IEnoobong/master             #266 Make StreamListener public (for Kotlin)
 # 4.1.0-beta2 ここまで
+
+$ git merge --no-commit abhishek1203/master          #262 Support auto_populate_reply_metadata
 
 ```
