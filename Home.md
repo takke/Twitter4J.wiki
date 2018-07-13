@@ -62,5 +62,6 @@ $ git merge --no-commit IEnoobong/master             #266 Make StreamListener pu
 # 4.1.0-beta2 ここまで
 
 $ git merge --no-commit abhishek1203/master          #262 Support auto_populate_reply_metadata
+$ git merge origin/add_exclude_reply_user_ids        #- Add exclude_reply_user_ids
 
 ```
