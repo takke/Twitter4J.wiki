@@ -40,6 +40,13 @@ $ git fetch IEnoobong master
 $ git remote add abhishek1203 git@github.com:abhishek1203/twitter4j.git
 $ git fetch abhishek1203 master
 
+# video support
+$ git remote add dk8996 git@github.com:dk8996/twitter4j.git
+$ git fetch dk8996 pr-chuncked-support
+
+$ git remote add sportagraph git@github.com:sportagraph/twitter4j.git
+$ git fetch sportagraph chunked-upload-support
+
 
 $ git checkout master
 
@@ -64,4 +71,7 @@ $ git merge --no-commit IEnoobong/master             #266 Make StreamListener pu
 $ git merge --no-commit abhishek1203/master          #262 Support auto_populate_reply_metadata
 $ git merge origin/add_exclude_reply_user_ids        #- Add exclude_reply_user_ids
 
+
+$ git merge --no-commit dk8996/pr-chuncked-support         #255 Adding Chuncked video support (Async)
+$ git merge --no-commit sportagraph/chunked-upload-support #258 Added support for chunked upload (again)
 ```
