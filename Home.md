@@ -9,9 +9,28 @@ $ mvn clean install -Dmaven.test.skip=true
 
 # branches
 
+## PR用ブランチ
+
+ - add_creating_ext_alt_text [#291](https://github.com/Twitter4J/Twitter4J/pull/291)
+ - add_exclude_reply_user_ids [#290](https://github.com/Twitter4J/Twitter4J/pull/290)
+ - more_flexible_video_uploading [#289](https://github.com/Twitter4J/Twitter4J/pull/289)
+
+## add_gradle_support
+
+gradle で開発するための build.gradle を配置したブランチ。
+
+このブランチをマージすると gradle で開発できるようになる
+
+
 ## yusuke_master
 
 @yusuke/twitter4j/master と同じもの。
+
+
+## twitter4a_master
+
+Twitter4A として開発していたもの。
+
 
 ## master
 
