@@ -34,11 +34,21 @@ Twitter4A として開発していたもの。
 
 ## master
 
-https://github.com/takke/twitter4j/commits/master
-
 元々は master_based_dev という名前だったもの。
 
 @yusuke/twitter4j/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
+
+```bash
+$ git remote add yusuke git@github.com:Twitter4J/Twitter4J.git
+$ git fetch yusuke master
+
+$ git reset --hard 8376fade8d557896bb9319fb46e39a55b134b166
+#$ git merge yusuke/master
+```
+
+
+
+
 
 ```bash
 $ git remote add Bunkerbewohner git@github.com:Bunkerbewohner/twitter4j.git
