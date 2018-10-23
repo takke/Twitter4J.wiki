@@ -42,7 +42,7 @@ $ git merge origin/add_exclude_reply_user_ids    #290 Add exclude_reply_user_ids
 $ git merge origin/more_flexible_video_uploading #289 More flexible video uploading
 
 # gradle で開発できるようにする
-$ git merge add_gradle_support
+$ git merge origin/add_gradle_support
 
 ```
 
