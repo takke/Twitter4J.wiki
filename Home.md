@@ -9,32 +9,22 @@ $ mvn clean install -Dmaven.test.skip=true
 
 # branches
 
-## PR用ブランチ
+## 各ブランチについて
 
- - add_creating_ext_alt_text [#291](https://github.com/Twitter4J/Twitter4J/pull/291)
- - add_exclude_reply_user_ids [#290](https://github.com/Twitter4J/Twitter4J/pull/290)
- - more_flexible_video_uploading [#289](https://github.com/Twitter4J/Twitter4J/pull/289)
-
-## add_gradle_support
-
-gradle で開発するための build.gradle を配置したブランチ。
-
-このブランチをマージすると gradle で開発できるようになる
-
-
-## yusuke_master
-
-@yusuke/twitter4j/master と同じもの。
-
-
-## twitter4a_master
-
-Twitter4A として開発していたもの。
+ * PR用ブランチ
+   - add_creating_ext_alt_text [#291](https://github.com/Twitter4J/Twitter4J/pull/291)
+   - add_exclude_reply_user_ids [#290](https://github.com/Twitter4J/Twitter4J/pull/290)
+   - more_flexible_video_uploading [#289](https://github.com/Twitter4J/Twitter4J/pull/289)
+ * add_gradle_support
+   - gradle で開発するための build.gradle を配置したブランチ。
+   - このブランチをマージすると gradle で開発できるようになる
+ * yusuke_master
+   - @yusuke/twitter4j/master と同じもの。
+ * twitter4a_master
+   - Twitter4A として開発していたもの。
 
 
 ## master
-
-元々は master_based_dev という名前だったもの。
 
 @yusuke/twitter4j/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
 
@@ -56,4 +46,4 @@ $ git merge add_gradle_support
 
 ```
 
-[ブランチの説明の過去ログ]
+- Twitter4J v4.0.6 ベースの頃のマージ手順は [ブランチの説明の過去ログ](https://github.com/takke/Twitter4J/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E8%AA%AC%E6%98%8E%E3%81%AE%E9%81%8E%E5%8E%BB%E3%83%AD%E3%82%B0) 参照。
