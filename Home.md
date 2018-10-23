@@ -42,11 +42,21 @@ Twitter4A として開発していたもの。
 $ git remote add yusuke git@github.com:Twitter4J/Twitter4J.git
 $ git fetch yusuke master
 
+# yusuke/masterの最新に追従
 $ git reset --hard 8376fade8d557896bb9319fb46e39a55b134b166
 #$ git merge yusuke/master
+
+# 必要なPRをマージ
+$ git merge origin/more_flexible_video_uploading #289 More flexible video uploading
+$ git merge origin/add_exclude_reply_user_ids    #290 Add exclude_reply_user_ids for auto_populate_reply_metadata
+$ git merge origin/add_creating_ext_alt_text     #291 Support creating ext alt text
+
+# gradle で開発できるようにする
+$ git merge add_gradle_support
+
 ```
 
-
+[その他]
 
 
 
