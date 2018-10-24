@@ -19,14 +19,14 @@ $ mvn clean install -Dmaven.test.skip=true
    - gradle で開発するための build.gradle を配置したブランチ。
    - このブランチをマージすると gradle で開発できるようになる
  * yusuke_master
-   - @yusuke/twitter4j/master と同じもの。
+   - @yusuke 改め Twitter4J/Twitter4J/master と同じもの。
  * twitter4a_master
    - Twitter4A として開発していたもの。
 
 
 ## master
 
-@yusuke/twitter4j/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
+Twitter4J/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
 
 ```bash
 $ git remote add yusuke git@github.com:Twitter4J/Twitter4J.git
