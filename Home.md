@@ -32,7 +32,11 @@ $ mvn clean install -Dmaven.test.skip=true
 $ git remote add yusuke git@github.com:Twitter4J/Twitter4J.git
 $ git fetch yusuke master
 
-# yusuke/masterの最新に追従
+$ git remote add SingingBush git@github.com:SingingBush/Twitter4J.git
+$ git fetch SingingBush bugfix/299_compile_error
+
+
+# Twitter4J/masterの最新に追従
 $ git reset --hard 8376fade8d557896bb9319fb46e39a55b134b166
 #$ git merge yusuke/master
 
@@ -40,6 +44,10 @@ $ git reset --hard 8376fade8d557896bb9319fb46e39a55b134b166
 $ git merge origin/add_creating_ext_alt_text     #291 Support creating ext alt text
 $ git merge origin/add_exclude_reply_user_ids    #290 Add exclude_reply_user_ids for auto_populate_reply_metadata
 $ git merge origin/more_flexible_video_uploading #289 More flexible video uploading
+
+$ git merge SingingBush/bugfix/299_compile_error #301 fix #299 re duplicated interface methods
+
+
 
 # gradle で開発できるようにする
 $ git merge origin/add_gradle_support
