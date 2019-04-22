@@ -15,9 +15,10 @@ $ mvn clean install -Dmaven.test.skip=true
    - add_creating_ext_alt_text [#291](https://github.com/Twitter4J/Twitter4J/pull/291)
    - add_exclude_reply_user_ids [#290](https://github.com/Twitter4J/Twitter4J/pull/290)
    - more_flexible_video_uploading [#289](https://github.com/Twitter4J/Twitter4J/pull/289)
+   - remove_user_obsolete_values [#325](https://github.com/Twitter4J/Twitter4J/pull/325)
  * add_gradle_support
    - gradle で開発するための build.gradle を配置したブランチ。
-   - このブランチをマージすると gradle で開発できるようになる
+   - このブランチをマージすると gradle (つまり AndroidStudio) で開発できるようになる
  * yusuke_master
    - @yusuke 改め Twitter4J/Twitter4J/master と同じもの。
  * twitter4a_master
@@ -46,6 +47,8 @@ $ git merge origin/add_exclude_reply_user_ids    #290 Add exclude_reply_user_ids
 $ git merge origin/more_flexible_video_uploading #289 More flexible video uploading
 
 $ git merge SingingBush/bugfix/299_compile_error #301 fix #299 re duplicated interface methods
+
+$ git merge remove_user_obsolete_values          #325 Remove user obsolete values
 
 
 
