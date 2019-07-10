@@ -65,3 +65,16 @@ $ git merge origin/add_gradle_support
 jitpack からどうぞ⇒ https://jitpack.io/#takke/Twitter4J/-SNAPSHOT
 
 https://jitpack.io/com/github/takke/twitter4j/-SNAPSHOT/maven-metadata.xml あたりを叩くとビルドされ、サブプロジェクト選べるっぽい。
+
+```gradle
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+dependencies {
+    implementation 'com.github.takke.twitter4j:twitter4j-core:-SNAPSHOT'
+}
+```
