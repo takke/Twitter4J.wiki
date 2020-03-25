@@ -50,7 +50,7 @@ $ git merge SingingBush/bugfix/299_compile_error #301 fix #299 re duplicated int
 
 $ git merge remove_user_obsolete_values          #325 Remove user obsolete values
 
-$ git merge add_okhttp_builder_callback_to_support_tls12 #xxx Add OnBuildOkHttpClientCallback to support TLS 1.2 on Android 4.x devices
+$ git merge add_okhttp_builder_callback_to_support_tls12 #329 Add OnBuildOkHttpClientCallback to support TLS 1.2 on Android 4.x devices
 
 # gradle で開発できるようにする
 $ git merge origin/add_gradle_support
