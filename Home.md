@@ -48,7 +48,7 @@ $ git merge SingingBush/bugfix/299_compile_error #301 fix #299 re duplicated int
 
 $ git merge remove_user_obsolete_values          #325 Remove user obsolete values
 $ git merge add_okhttp_builder_callback_to_support_tls12 #329 Add OnBuildOkHttpClientCallback to support TLS 1.2
-$ git merge add_additional_media_info                    #xxx Add additional_media_info for video
+$ git merge add_additional_media_info                    #344 Add additional_media_info for video
 
 
 # gradle で開発できるようにする
