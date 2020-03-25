@@ -46,9 +46,9 @@ $ git merge origin/more_flexible_video_uploading #289 More flexible video upload
 
 $ git merge SingingBush/bugfix/299_compile_error #301 fix #299 re duplicated interface methods
 
-$ git merge remove_user_obsolete_values          #325 Remove user obsolete values
-$ git merge add_okhttp_builder_callback_to_support_tls12 #329 Add OnBuildOkHttpClientCallback to support TLS 1.2
-$ git merge add_additional_media_info                    #344 Add additional_media_info for video
+$ git merge origin/remove_user_obsolete_values                  #325 Remove user obsolete values
+$ git merge origin/add_okhttp_builder_callback_to_support_tls12 #329 Add OnBuildOkHttpClientCallback to support TLS 1.2
+$ git merge origin/add_additional_media_info                    #344 Add additional_media_info for video
 
 
 # gradle で開発できるようにする
