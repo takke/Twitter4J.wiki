@@ -19,8 +19,6 @@ $ mvn clean install -Dmaven.test.skip=true
  * add_gradle_support
    - gradle で開発するための build.gradle を配置したブランチ。
    - このブランチをマージすると gradle (つまり AndroidStudio) で開発できるようになる
- * yusuke_master
-   - @yusuke 改め Twitter4J/Twitter4J/master と同じもの。
  * twitter4a_master
    - Twitter4A として開発していたもの。
 
