@@ -61,7 +61,26 @@ $ git merge origin/add_gradle_support
 
 ## この master を使いたい
 
-jitpack からどうぞ⇒ https://jitpack.io/#takke/Twitter4J/-SNAPSHOT
+### bintray 版
+https://bintray.com/takke/maven/twitter4j-takke-mod
+
+```gradle
+allprojects {
+    repositories {
+        maven { url 'https://dl.bintray.com/takke/maven' }
+    }
+}
+```
+
+```gradle
+dependencies {
+    implementation 'org.twitter4j:twitter4j-core:4.0.8-20200811'
+}
+```
+
+### jitpack 版
+
+こちらからどうぞ⇒ https://jitpack.io/#takke/Twitter4J/-SNAPSHOT
 
 https://jitpack.io/com/github/takke/twitter4j/-SNAPSHOT/maven-metadata.xml あたりを叩くとビルドされ、サブプロジェクト選べるっぽい。
 
@@ -69,7 +88,6 @@ https://jitpack.io/com/github/takke/twitter4j/-SNAPSHOT/maven-metadata.xml あ�
 ```gradle
 allprojects {
     repositories {
-        ...
         maven { url 'https://jitpack.io' }
     }
 }
