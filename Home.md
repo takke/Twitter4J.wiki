@@ -64,6 +64,8 @@ $ git merge origin/add_gradle_support
 ### bintray 版
 https://bintray.com/takke/maven/twitter4j-takke-mod
 
+[ ![Download](https://api.bintray.com/packages/takke/maven/twitter4j-takke-mod/images/download.svg) ](https://bintray.com/takke/maven/twitter4j-takke-mod/_latestVersion)
+
 ```gradle
 allprojects {
     repositories {
@@ -74,7 +76,7 @@ allprojects {
 
 ```gradle
 dependencies {
-    implementation 'org.twitter4j:twitter4j-core:4.0.8-20200811'
+    implementation 'org.twitter4j:twitter4j-core:$LATEST_VERSION'
 }
 ```
 
