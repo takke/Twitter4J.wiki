@@ -80,24 +80,5 @@ dependencies {
 }
 ```
 
-### jitpack 版
+古い jitpack 版の情報は [こちら](https://github.com/takke/Twitter4J/wiki/jitpack-%E7%89%88) に移動しました。
 
-こちらからどうぞ⇒ https://jitpack.io/#takke/Twitter4J/-SNAPSHOT
-
-https://jitpack.io/com/github/takke/twitter4j/-SNAPSHOT/maven-metadata.xml あたりを叩くとビルドされ、サブプロジェクト選べるっぽい。
-
-- Add the JitPack repository to your build file
-```gradle
-allprojects {
-    repositories {
-        maven { url 'https://jitpack.io' }
-    }
-}
-```
-
-- Add the dependency
-```gradle
-dependencies {
-    implementation 'com.github.takke.twitter4j:twitter4j-core:-SNAPSHOT'
-}
-```
