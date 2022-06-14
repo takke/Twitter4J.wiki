@@ -55,7 +55,7 @@ $ git merge origin/add_gradle_support
 
 ```
 
-- 本家に送ったPRがマージされず差分が大きすぎるので、その後直接修正を行っている
+- 本家に送ったPRがマージされず差分が大きすぎるので、その後直接修正を行っている([CHANGELOG.md](https://github.com/takke/Twitter4J/blob/master/CHANGELOG.md)参照)
 
 
 - Twitter4J v4.0.6 ベースの頃のマージ手順は [ブランチの説明の過去ログ](https://github.com/takke/Twitter4J/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E8%AA%AC%E6%98%8E%E3%81%AE%E9%81%8E%E5%8E%BB%E3%83%AD%E3%82%B0) 参照。
