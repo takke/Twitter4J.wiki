@@ -25,7 +25,7 @@ $ mvn clean install -Dmaven.test.skip=true
 
 ## master
 
-Twitter4J/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
+- Twitter4J/master をベースに、TwitPane に必要な PR (というかブランチ)をマージしたもの。
 
 ```bash
 $ git remote add yusuke git@github.com:Twitter4J/Twitter4J.git
@@ -50,11 +50,12 @@ $ git merge origin/remove_user_obsolete_values                  #325 Remove user
 $ git merge origin/add_okhttp_builder_callback_to_support_tls12 #329 Add OnBuildOkHttpClientCallback to support TLS 1.2
 $ git merge origin/add_additional_media_info                    #344 Add additional_media_info for video
 
-
 # gradle で開発できるようにする
 $ git merge origin/add_gradle_support
 
 ```
+
+- 本家に送ったPRがマージされず差分が大きすぎるので、その後直接修正を行っている
 
 
 - Twitter4J v4.0.6 ベースの頃のマージ手順は [ブランチの説明の過去ログ](https://github.com/takke/Twitter4J/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E8%AA%AC%E6%98%8E%E3%81%AE%E9%81%8E%E5%8E%BB%E3%83%AD%E3%82%B0) 参照。
